@@ -1,27 +1,15 @@
-### Mengatur Database
+### Pada pembuatan kali ini kita menggunakan Bootstrap dan JQuery agar tampilan lebih rapi. Langkah-langkah yang harus dilakukan yaitu:
 
-1. Buka SQLyog, kemudian buka database yang telah dibuat dalam pembuatan Login kemarin. Lalu *alter table* user untuk mengedit yang perlu kita tambahkan dalam pengaturan database kali ini. Kita tambahkan kolom nama *user_id*,*user_name*, dan *user_email*
+#### Menyiapkan apa yang dibutuhkan
 
-   ![image](https://user-images.githubusercontent.com/62317649/87248067-95b95d80-c481-11ea-8219-851d9158751c.png)
+1. Menyiapkan CodeIgniter 4 yang sudah di download kemarin dan namai folder tersebut dengan nama **Login - CRUD** Di dalam folder tersebut sudah terdapat fungsi-fungsi Login. Jadi jika ingin dicek maka dengan url localhost:8080/user
 
-2. Kemudian kita isikan 3 kolom baru tersebut seperti di bawah ini, lalu jangan lupa untuk simpan/save
+   ![image](https://user-images.githubusercontent.com/62317649/87430315-3e48f800-c60f-11ea-9c51-8b61a8bf2cd6.png)
 
-   ![1](https://user-images.githubusercontent.com/62317649/87248213-7838c380-c482-11ea-9e0d-19c2ad928ce8.PNG)
+2. Menyiapkan JQuery v3.4.1 bisa pakai yang online dengan link https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css . Karena kita akan menggunakan JQuery secara online jadi tidak perlu untuk di download.
 
-3. Setelah itu download bootstrap untuk tampilan data dari database lebih rapi. Jika sudah ekstrak file tersebut dan paste dalam folder *public*. Tidak lupa dengan JQuery yang juga di simpan dalam folder *public*
+3. Menyiapkan Bootstrap v4.4.x. bisa pakai yang online dengan link https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css . Karena kita akan menggunakan JQuery secara online jadi tidak perlu untuk di download.
 
-    ![image](https://user-images.githubusercontent.com/62317649/87248838-06627900-c486-11ea-9da7-f0aa024216d2.png)
+#### Membuat fungsi untuk menampilkan data
 
-### Membuat fungsi untuk menampilkan data
-
-1. Kita buka kembali file *my_user* berada di App/Models dan tambahkan beberapa code seperti di bawah ini yang memiliki fungsi untuk menampilkan data yang ada di database.
-
-   ![image](https://user-images.githubusercontent.com/62317649/87248286-ec736700-c482-11ea-865a-ea4f8f36c266.png)
-
-2. Jika sudah, kita buka file *User.php* pada App/Controllers. Lalu ubah code **public function index()** sebelumnya menjadi seperti di bawah ini
-
-   ![image](https://user-images.githubusercontent.com/62317649/87248681-feeea000-c484-11ea-8c17-6da58d13cc60.png)
-
-3. Lalu kita membuat file aru di dalam folder *Views* dengan nama **user_view.php** yang erisikan code seperti di bawah ini
-
-   ![image](https://user-images.githubusercontent.com/62317649/87248933-432e7000-c486-11ea-9dc1-3a5b8b0eaa4a.png)
+1. Kita akan gunakan project yang kemarin, jadi langkah selanjutnya dengan membuat file baru dengan nama *User_login.php* di App/View
