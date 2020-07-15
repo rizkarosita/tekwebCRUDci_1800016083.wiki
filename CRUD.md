@@ -30,7 +30,7 @@
 
    ![image](https://user-images.githubusercontent.com/62317649/87500330-61fb5500-c686-11ea-9bb6-6df3fd1f809e.png)
 
-   Untuk method $data = array( ...  yang berisikan 'email','password','firstname','lastname' itu merupakan isi dari database yang sudah dibuat minggu lalu yang sedikit ada perubahan, jadi pada *array(* diisikan sesuai dengan isi database masing-masing.
+   Untuk method $data = array( ...  yang berisikan 'email' , 'password' , 'firstname' , 'lastname' itu merupakan isi dari database yang sudah dibuat minggu lalu yang sedikit ada perubahan, jadi pada *array(* diisikan sesuai dengan isi database masing-masing.
 
 5. Selanjutnya kita buka file *User_model.php* untuk diisikan code seperti di bawah ini
 
@@ -40,21 +40,21 @@
 
 6.  Lalu kita buka file *User_views.php* untuk diisikan code seperti di bawah ini
 
-    ![image](https://user-images.githubusercontent.com/62317649/87501996-b274b180-c68a-11ea-9fbe-4f93de62abf5.png)
+    ![image](https://user-images.githubusercontent.com/62317649/87507703-0df96c00-c698-11ea-9e2b-db00abef047d.png)
 
     Untuk tampilan dibagian header, sedangkan di bawah ini tampilan untuk menampilkan isi database
 
-    ![image](https://user-images.githubusercontent.com/62317649/87502102-ed76e500-c68a-11ea-8afe-a5be1b5c0075.png)
+    ![image](https://user-images.githubusercontent.com/62317649/87507770-2b2e3a80-c698-11ea-84aa-cdda5516eec8.png)
 
     Di bawah ini tampilan untuk *Add User*
 
-    ![image](https://user-images.githubusercontent.com/62317649/87502195-2c0c9f80-c68b-11ea-9a19-fdff58ff86b3.png)
+    ![image](https://user-images.githubusercontent.com/62317649/87509003-d04a1280-c69a-11ea-8ff1-301809e89a88.png)
 
-    ![4](https://user-images.githubusercontent.com/62317649/87502384-a3423380-c68b-11ea-9f1b-c893af76ec48.PNG)
+    ![6](https://user-images.githubusercontent.com/62317649/87507953-82cca600-c698-11ea-9efc-6fb65c480704.PNG)
 
     Di bawah ini tampilan untuk *Edit User*
 
-    ![image](https://user-images.githubusercontent.com/62317649/87502440-c4a31f80-c68b-11ea-9dfd-f3fb4b0a3cf7.png)
+    ![image](https://user-images.githubusercontent.com/62317649/87509058-f40d5880-c69a-11ea-92fd-44609a3aa63d.png)
 
     ![5](https://user-images.githubusercontent.com/62317649/87502523-f320fa80-c68b-11ea-826a-961d666118fa.PNG)
 
@@ -62,8 +62,44 @@
 
     ![image](https://user-images.githubusercontent.com/62317649/87502575-0f249c00-c68c-11ea-870f-ef77d618ea54.png)
 
-    Di bawah ini tampilan untuk get edit dan get delete
+    Di bawah ini tampilan untuk *get edit* dan *get delete*
 
     ![image](https://user-images.githubusercontent.com/62317649/87502681-6460ad80-c68c-11ea-8824-7ade80d1de0a.png)
 
-  
+7. Jika sudah maka kita testing dengan menggunakan alamat http://localhost:8080/user_login, maka tampilan user_login akan menjadi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/87508125-e22ab600-c698-11ea-815e-c8e4a2df0c68.png)
+
+   Tombol **Tambah Data**, tampilan akan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/87509107-130bea80-c69b-11ea-8a59-1fe4f3659523.png)
+
+   Tombol **Edit**, tampilan akan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/87509156-3040b900-c69b-11ea-9e9b-b9ef13e287db.png)
+
+   Tombol **Delete**, tampilan akan seperti di bawah ini  
+
+   ![image](https://user-images.githubusercontent.com/62317649/87508288-3c2b7b80-c699-11ea-9c01-b8ca393575c2.png)
+
+8. Tampilan sudah rapi, kita lanjutkan untuk menghubungkan antara Login dengan CRUD. Maka kita buka file *login.php* pada bagian code di bawah ini diubah alamat yang sebelumnya *creative.php* menjadi *user_login*
+
+  ![image](https://user-images.githubusercontent.com/62317649/87508726-3d10dd00-c69a-11ea-85f9-1c26974d935c.png)
+
+#### Mencoba masuk dari Login
+
+1. Login terlebih dahulu
+
+   ![image](https://user-images.githubusercontent.com/62317649/87508580-e4d9db00-c699-11ea-9929-b05d89e07642.png)
+
+2. Jika berhasil login maka akan langsung masuk ke link Add User/user_login
+
+   ![image](https://user-images.githubusercontent.com/62317649/87508827-6b8eb800-c69a-11ea-8e7b-308a50e60749.png)
+
+3. Klik **Tambah Data** dan isi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/87509277-65e5a200-c69b-11ea-82a1-103fa6ab297d.png)
+
+4. Kemudian klik *Update* maka akan menjadi seperti di bawah ini
+
+   
