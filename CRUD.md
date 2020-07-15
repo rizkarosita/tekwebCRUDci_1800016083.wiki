@@ -26,15 +26,15 @@
 
 4. Jika sudah kita buka file *User_login.php* di App/Controllers dan diisikan code seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/87500291-4db75800-c686-11ea-8c05-afe99463e0b0.png)
+   ![image](https://user-images.githubusercontent.com/62317649/87543311-b296a080-c6ce-11ea-84c6-b38fb6ed3849.png)
 
-   ![image](https://user-images.githubusercontent.com/62317649/87500330-61fb5500-c686-11ea-9bb6-6df3fd1f809e.png)
+   ![image](https://user-images.githubusercontent.com/62317649/87543347-c8a46100-c6ce-11ea-9fbe-b1b085a1fa7b.png)
 
-   Untuk method $data = array( ...  yang berisikan 'email' , 'password' , 'firstname' , 'lastname' itu merupakan isi dari database yang sudah dibuat minggu lalu yang sedikit ada perubahan, jadi pada *array(* diisikan sesuai dengan isi database masing-masing.
+   Untuk method $data = array( ...  yang berisikan 'firstname' , 'lastname' , 'email' , 'password' , itu merupakan isi dari database yang sudah dibuat minggu lalu yang sedikit ada perubahan, jadi pada *array(* diisikan sesuai dengan isi database masing-masing.
 
 5. Selanjutnya kita buka file *User_model.php* untuk diisikan code seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/87499225-eac4c180-c683-11ea-9280-264a9a72dc58.png)
+   ![image](https://user-images.githubusercontent.com/62317649/87543460-00130d80-c6cf-11ea-9e7a-ec856f5dcece.png)
 
    Code di atas terdapat beberapa fungsi untuk melakukan proses CRUD. Seperti **public function getUser()** fungsi untuk mendapatkan data dari sebuah database, **public function saveUser($data)** fungsi untuk menyimpan sebuah data nantinya, **public function updateUser($data, $id)** fungsi untuk memperbarui data yang telah ditambahkan atau dikurangi, dan **public function deleteUser($id)** fungsi untuk menghapus sebuah data.
 
@@ -44,7 +44,7 @@
 
     Untuk tampilan dibagian header, sedangkan di bawah ini tampilan untuk menampilkan isi database
 
-    ![image](https://user-images.githubusercontent.com/62317649/87507770-2b2e3a80-c698-11ea-84aa-cdda5516eec8.png)
+    ![image](https://user-images.githubusercontent.com/62317649/87543574-2cc72500-c6cf-11ea-80ea-7e59bcb7edf7.png)
 
     Di bawah ini tampilan untuk *Add User*
 
