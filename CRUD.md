@@ -34,7 +34,7 @@
 
 5. Selanjutnya kita buka file *User_model.php* untuk diisikan code seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/87543460-00130d80-c6cf-11ea-9e7a-ec856f5dcece.png)
+   ![image](https://user-images.githubusercontent.com/62317649/87624458-08f8f300-c752-11ea-8b8c-a16514925c6c.png)
 
    Code di atas terdapat beberapa fungsi untuk melakukan proses CRUD. Seperti **public function getUser()** fungsi untuk mendapatkan data dari sebuah database, **public function saveUser($data)** fungsi untuk menyimpan sebuah data nantinya, **public function updateUser($data, $id)** fungsi untuk memperbarui data yang telah ditambahkan atau dikurangi, dan **public function deleteUser($id)** fungsi untuk menghapus sebuah data.
 
@@ -100,18 +100,37 @@
 
    ![image](https://user-images.githubusercontent.com/62317649/87556328-b6332300-c6e0-11ea-93ba-f087d74d34fe.png)
 
-4. Kemudian klik *Save* maka akan menjadi seperti di bawah ini
+   Kemudian klik *Save* maka akan menjadi seperti di bawah ini
 
    ![image](https://user-images.githubusercontent.com/62317649/87556408-cf3bd400-c6e0-11ea-80df-91e62b09120a.png)
 
-5. Jika di cek dalam database akan seperti di bawah ini
+   Jika di cek dalam database akan seperti di bawah ini
 
    ![image](https://user-images.githubusercontent.com/62317649/87557040-a2d48780-c6e1-11ea-9f79-2ba546c40cc0.png)
 
-6. Klik *Edit* seperti di bawah ini
+6. Klik **Edit** seperti di bawah ini
 
-   
+   ![image](https://user-images.githubusercontent.com/62317649/87624581-507f7f00-c752-11ea-809f-0314b1c77128.png)
 
-6. Kemudian klik *Update* maka tampilan akan menjadi seperti di bawah ini
+   Kemudian klik *Update* maka tampilan akan menjadi seperti di bawah ini
 
-      
+   ![image](https://user-images.githubusercontent.com/62317649/87624615-642ae580-c752-11ea-96a2-bf805ed5dc22.png)
+
+   Jika di cek dalam database akan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/87624708-8fadd000-c752-11ea-90fa-e5a9201f00dc.png)
+
+7. Klik **Delete** pada akun yang akan di delete, maka akan langsung muncul sebuah notif seperti di bawah ini dan saya memilih akun mickey yang akan saya hapus
+
+   ![image](https://user-images.githubusercontent.com/62317649/87624785-c2f05f00-c752-11ea-8953-5da1261c5349.png)
+
+   Jika sudah dihapus maka akan menjadi tampilan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/87624834-e2878780-c752-11ea-995a-090736f45d3b.png)
+
+   Jika dalam database akan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/87624880-fa5f0b80-c752-11ea-834d-d4fb27f18d67.png)
+
+
+Cukup sekian dari tutorial ini, terima kasih~
